@@ -77,7 +77,17 @@ private:
 
 int main({
 
+    Display dispDigital("digital");
+    Display dispAnalogico("analogico");
 
+    Reloj reloj1(10, 15, 55);
+    reloj1.asignarDisplay(&dispDigital);
+
+    Reloj reloj2(10, 15, 55);
+    reloj2.asignarDisplay(&dispAnalogico);
+
+    reloj1.mostrarReloj();
+    reloj2.mostrarReloj();
 
     return 0;
 })
