@@ -49,3 +49,21 @@ public:
 
 
 };
+
+class Examen {
+private:
+    string asignatura;
+    string ciclo;
+    Fecha fecha;
+    Hora hora;
+public:
+    Examen(string asignatura, string ciclo, int dia, int mes, int anio, int h, int min)
+        : asignatura(asignatura), ciclo(ciclo), fecha(dia, mes, anio), hora(h, min) {}
+
+    void mostrarExamen() {
+        cout << "Asignatura: " << asignatura << endl;
+        cout << "Ciclo: " << ciclo << endl;
+        cout << "Fecha: " << fecha.mostrarFecha() << endl;
+        cout << "Hora: " << hora.mostrarHora() << endl;
+    }
+};
