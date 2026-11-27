@@ -38,6 +38,18 @@ public:
     }
 };
 
+class OrdenTrabajo {
+private:
+    int idOrden;
+    Cliente* cliente;
+    Auto* vehiculo;
+public:
+    OrdenTrabajo(int id, Cliente* c, Auto* a)
+    : idOrden(id), cliente(c), vehiculo(a){
+    }
+
+};
+
 int main(){
 
     return 0;
