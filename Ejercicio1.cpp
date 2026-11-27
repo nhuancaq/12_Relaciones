@@ -4,43 +4,32 @@
 
 using namespace std;
 
-
-class Display{
+class Display {
 private:
     string tipo;
 public:
-    Display(string tipo = "digital"){
-        this ->tipo = tipo;
+    Display(string tipo = "digital") {
+        this->tipo = tipo;
     }
-    string getTipo(){
+    string getTipo() {
         return tipo;
     }
-
 };
 
-class Hora{
+class Hora {
 private:
     int hora;
     int minutos;
     int segundos;
 public:
     Hora(int h, int m, int s) {
-        hora =h;
-        minutos =m;
-        segundos =s;
+        hora = h;
+        minutos = m;
+        segundos = s;
     }
-
-    int getHora(){
-        return hora;
-    }
-    int getMinutos(){
-        return minutos;
-    }
-    int getSegundos(){
-        return segundos;
-    }
-
-
+    int getHora() { return hora; }
+    int getMinutos() { return minutos; }
+    int getSegundos() { return segundos; }
 };
 
 class Reloj {
@@ -75,8 +64,7 @@ private:
     }
 };
 
-int main({
-
+int main() {
     Display dispDigital("digital");
     Display dispAnalogico("analogico");
 
@@ -90,4 +78,4 @@ int main({
     reloj2.mostrarReloj();
 
     return 0;
-})
+}
