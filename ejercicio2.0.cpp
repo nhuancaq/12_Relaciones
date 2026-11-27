@@ -25,3 +25,27 @@ public:
         return ss.str();
     }
 };
+
+class hora {
+private:
+ int minuto;
+public:
+    hora(int h=0, int m=0) : hora(h),minuto(m){
+
+    }
+    int getHora(){
+        return hora;
+    }
+    int getMinuto(){
+        return minuto;
+    }
+
+    string mostrarHora(){
+        stringstream ss;
+        ss<<st¿etw(2)<<setfill('0')<<hora<<":"<<setw(2)<<setfill('0')<<minuto;
+        return ss.str();
+    }
+
+
+
+};
