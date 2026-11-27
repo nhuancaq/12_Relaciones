@@ -20,6 +20,24 @@ public:
 
 };
 
+class Auto{
+private:
+    string marca;
+    string modelo;
+    string color;
+    string placas;
+public:
+    Auto(string marca, string modelo, string color, string placas)
+    : marca(marca), modelo(modelo), color(color), placas(placas){
+
+    }
+    void mostrarAuto(){
+        cout<<"Vehiculo: "<<marca<<" "<<modelo<<"("<<color<<")"<<endl;
+        cout<<"PLacas: "<<placas<<endl;
+        
+    }
+};
+
 int main(){
 
     return 0;
