@@ -67,3 +67,10 @@ public:
         cout << "Hora: " << hora.mostrarHora() << endl;
     }
 };
+
+int main(){
+
+    Examen ex("Programación Avanzada", "Segundo",26, 11, 2026, 14, 30);
+    ex.mostrarExamen();
+    return 0;
+}
