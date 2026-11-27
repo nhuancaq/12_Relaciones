@@ -51,6 +51,11 @@ public:
 };
 
 int main(){
+    Cliente c1("Natalia Quispe", "Av. Bolognesi 450", "952123456");
+    Auto a1("Toyota", "Corolla", "Morado", "Z4B-890");
+    
+    OrdenTrabajo orden1(1001, &c1, &a1);
+    orden1.mostrarOrden();
 
     return 0;
 }
